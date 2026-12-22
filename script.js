@@ -53,3 +53,41 @@ const sectionObserver = new IntersectionObserver((entries) => {
 }, { rootMargin: "-35% 0px -55% 0px" });
 
 sections.forEach((section) => sectionObserver.observe(section));
+
+// Open featured project images in a simple local preview
+const projectModal = document.querySelector("#project-modal");
+const projectModalImage = projectModal.querySelector("img");
+const projectModalTitle = projectModal.querySelector("#project-modal-title");
+const projectModalClose = projectModal.querySelector(".project-modal-close");
+
+function openProjectPreview(card) {
+  const image = card.querySelector("img");
+  projectModalImage.src = image.src;
+  projectModalImage.alt = image.alt;
+  projectModalTitle.textContent = card.dataset.projectTitle;
+  projectModal.hidden = false;
+  projectModalClose.focus();
+}
+
+function closeProjectPreview() {
+  projectModal.hidden = true;
+  projectModalImage.src = "";
+}
+
+document.querySelectorAll(".project-card").forEach((card) => {
+  card.addEventListener("click", () => openProjectPreview(card));
+  card.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openProjectPreview(card);
+    }
+  });
+});
+
+projectModalClose.addEventListener("click", closeProjectPreview);
+projectModal.addEventListener("click", (event) => {
+  if (event.target === projectModal) closeProjectPreview();
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !projectModal.hidden) closeProjectPreview();
+});
