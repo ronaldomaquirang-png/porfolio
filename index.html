@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Information Technology student portfolio">
+  <title>IT Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="circuit-bg" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Portfolio home">&lt;/&gt;</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <p class="eyebrow">STUDENT PROFILE / 2026</p>
+      <!-- HEADER TITLE: Replace this text with your name or preferred portfolio title -->
+      <h1>Information<br><span>Technology</span></h1>
+      <h2>Student Portfolio</h2>
+      <p class="hero-description">Projects &amp; Technical Skills</p>
+      <a class="scroll-cue" href="#profile" aria-label="Scroll to profile">
+        <span>Explore profile</span>
+        <b>↓</b>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="profile-section container" id="profile">
+      <div class="profile-card reveal">
+        <div class="profile-photo-wrap">
+          <!-- PROFILE PICTURE: Replace with your own profile image -->
+          <img src="images/profile.svg" alt="Profile Picture">
+        </div>
+        <div class="profile-details">
+          <!-- STUDENT NAME: Replace with your name -->
+          <p class="section-tag">01 / STUDENT</p>
+          <h2>Alex Morgan</h2>
+          <!-- COURSE/SPECIALIZATION: Replace with your course and specialization -->
+          <p class="course">BS Information Technology</p>
+          <p>Specialization: Cybersecurity &amp; Network Administration</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="section-tag">02 / ABOUT</p>
+        <h2>About <span>Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <!-- ABOUT ME: Replace this introduction with your personal introduction -->
+        <p class="about-copy reveal">I am a motivated Information Technology student with a strong interest in building secure, reliable, and accessible digital systems. I enjoy turning complex problems into practical solutions and continuously improving through hands-on projects.</p>
+        <div class="achievement-card reveal">
+          <h3>Key Achievements</h3>
+          <ul>
+            <!-- ACHIEVEMENTS: Replace or add your achievements -->
+            <li>Dean's List — 2024 &amp; 2025</li>
+            <li>Built 8+ academic and personal projects</li>
+            <li>CompTIA IT Fundamentals+ certified</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="interests">
+      <div class="section-heading reveal">
+        <p class="section-tag">03 / EXPERTISE</p>
+        <h2>Areas of <span>Interest</span></h2>
+      </div>
+      <div class="interest-grid">
+        <!-- INTERESTS: Replace these titles/descriptions if needed -->
+        <article class="interest-card reveal"><b>01</b><h3>Software Engineering</h3><p>Application design, development, and testing.</p></article>
+        <article class="interest-card reveal"><b>02</b><h3>Cloud Computing</h3><p>Cloud infrastructure, services, and deployment.</p></article>
+        <article class="interest-card reveal"><b>03</b><h3>Network Security</h3><p>Defensive security and secure network design.</p></article>
+        <article class="interest-card reveal"><b>04</b><h3>Database Administration</h3><p>Data modeling, optimization, and administration.</p></article>
+        <article class="interest-card reveal"><b>05</b><h3>DevOps &amp; Automation</h3><p>Continuous delivery and infrastructure automation.</p></article>
+        <article class="interest-card reveal"><b>06</b><h3>Systems Analysis</h3><p>Requirements analysis and solution architecture.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading reveal">
+        <p class="section-tag">04 / SELECTED WORK</p>
+        <h2>Featured <span>Projects</span></h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <!-- PROJECT 1 IMAGE: Replace the src below with your project screenshot -->
+          <img src="images/project1.svg" alt="Project 1">
+          <div class="project-body">
+            <!-- PROJECT 1: Replace the title, description, and technologies -->
+            <p class="project-number">PROJECT / 01</p>
+            <h3>Secure Inventory System</h3>
+            <p>A role-based inventory platform with audit logs and encrypted credentials.</p>
+            <div class="tags"><span>HTML</span><span>PHP</span><span>MySQL</span></div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <!-- PROJECT 2 IMAGE: Replace the src below with your project screenshot -->
+          <img src="images/project2.svg" alt="Project 2">
+          <div class="project-body">
+            <!-- PROJECT 2: Replace the title, description, and technologies -->
+            <p class="project-number">PROJECT / 02</p>
+            <h3>Cloud Monitoring Dashboard</h3>
+            <p>A real-time dashboard for service health, usage, and alert monitoring.</p>
+            <div class="tags"><span>JavaScript</span><span>AWS</span><span>API</span></div>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <!-- PROJECT 3 IMAGE: Replace the src below with your project screenshot -->
+          <img src="images/project3.svg" alt="Project 3">
+          <div class="project-body">
+            <!-- PROJECT 3: Replace the title, description, and technologies -->
+            <p class="project-number">PROJECT / 03</p>
+            <h3>Network Vulnerability Lab</h3>
+            <p>A controlled environment for testing scans, findings, and remediation plans.</p>
+            <div class="tags"><span>Kali Linux</span><span>Nmap</span><span>Wireshark</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="credentials">
+      <div class="section-heading reveal">
+        <p class="section-tag">05 / CREDENTIALS</p>
+        <h2>Certifications &amp; <span>Education</span></h2>
+      </div>
+      <div class="credentials-grid">
+        <!-- EDUCATION: Replace with your educational background -->
+        <article class="credential-card reveal">
+          <p class="credential-label">EDUCATION</p>
+          <h3>Bachelor of Science in Information Technology</h3>
+          <p>University of Technology · 2023–Present</p>
+          <p>Major: Cybersecurity &amp; Network Administration</p>
+        </article>
+        <!-- CERTIFICATIONS: Replace with your certifications -->
+        <article class="credential-card reveal">
+          <p class="credential-label">CERTIFICATIONS</p>
+          <h3>CompTIA IT Fundamentals+</h3>
+          <p>CompTIA · 2025</p>
+          <h3>Cisco Networking Basics</h3>
+          <p>Cisco Networking Academy · 2025</p>
+        </article>
+        <!-- ACHIEVEMENTS: Replace with academic achievements -->
+        <article class="credential-card reveal">
+          <p class="credential-label">ACADEMIC ACHIEVEMENTS</p>
+          <h3>Dean's List</h3>
+          <p>2024 &amp; 2025</p>
+          <h3>Outstanding Student Project</h3>
+          <p>Department of IT · 2025</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-content">
+      <div>
+        <p class="section-tag">LET'S CONNECT</p>
+        <!-- NAME: Replace with your name -->
+        <h2>Alex Morgan</h2>
+      </div>
+      <div class="social-links">
+        <!-- LINKS: Replace # with your GitHub, Facebook, and email links -->
+        <a href="#" aria-label="GitHub">GitHub ↗</a>
+        <a href="#" aria-label="Facebook">Facebook ↗</a>
+        <a href="mailto:alex.morgan@example.com">Email ↗</a>
+      </div>
+    </div>
+    <p class="copyright container">© 2026 Alex Morgan · Information Technology Student</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
