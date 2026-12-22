@@ -1,4 +1,3 @@
-// Mobile navigation
 const navToggle = document.querySelector(".nav-toggle");
 const navLinks = document.querySelector(".nav-links");
 
@@ -14,7 +13,6 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
   });
 });
 
-// Smooth scrolling for internal links
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
   link.addEventListener("click", (event) => {
     const href = link.getAttribute("href");
@@ -26,7 +24,6 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
   });
 });
 
-// Subtle entrance animations
 const revealItems = document.querySelectorAll(".reveal");
 const revealObserver = new IntersectionObserver((entries, observer) => {
   entries.forEach((entry) => {
@@ -39,7 +36,6 @@ const revealObserver = new IntersectionObserver((entries, observer) => {
 
 revealItems.forEach((item) => revealObserver.observe(item));
 
-// Highlight the navigation section currently in view
 const sections = document.querySelectorAll("main section[id]");
 const navItems = document.querySelectorAll(".nav-links a");
 
@@ -54,7 +50,6 @@ const sectionObserver = new IntersectionObserver((entries) => {
 
 sections.forEach((section) => sectionObserver.observe(section));
 
-// Open featured project images in a simple local preview
 const projectModal = document.querySelector("#project-modal");
 const projectModalImage = projectModal.querySelector("img");
 const projectModalTitle = projectModal.querySelector("#project-modal-title");
